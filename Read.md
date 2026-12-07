@@ -1,0 +1,1 @@
+Repository ini dibuat untuk memenuhi tugas UAS mata kuliah Aplikasi Komputer. Dalam repository ini berisi beberapa file, seperti file EMT (Euler Math Toolbox), grafik hasil EMT, PDF Latex EMT, file markdown EMT, dan lain-lain. 
