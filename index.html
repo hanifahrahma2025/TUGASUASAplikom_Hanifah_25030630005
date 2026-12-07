@@ -1,87 +1,11 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tugas UAS Aplikom - Hanifah</title>
-    <style>
-        body { font-family: Arial, sans-serif; max-width: 850px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #333; }
-        h1 { color: #2c3e50; margin-bottom: 5px; }
-        h2 { color: #34495e; border-bottom: 2px solid #eee; padding-bottom: 5px; margin-top: 28px; font-size: 18px; }
-        ul { list-style-type: none; padding: 0; }
-        li { margin: 8px 0; }
-        a { text-decoration: none; color: #0366d6; font-size: 16px; }
-        a:hover { text-decoration: underline; }
-        .grid-gambar { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 8px; margin-top: 10px; }
-        .grid-gambar a { font-size: 13px; background: #f8f9fa; padding: 8px 10px; border: 1px solid #ddd; border-radius: 5px; display: block; word-break: break-all; }
-        .btn-back { background: #eef2f7; border: 1px solid #ccd6e0; padding: 6px 12px; border-radius: 5px; cursor: pointer; font-size: 14px; margin-bottom: 15px; display: none; }
-    </style>
+  <meta charset="UTF-8">
+  <meta http-equiv="refresh" content="0; url=https://github.com/hanifahrahma2025/TUGASUASAplikom_Hanifah_25030630005">
+  <title>Mengalihkan...</title>
 </head>
 <body>
-    <h1>Tugas UAS Aplikasi Komputer</h1>
-    <p><strong>Nama:</strong> Hanifah Rahma<br><strong>NIM:</strong> 25030630005</p>
-
-    <button id="btn-back" class="btn-back" onclick="muatData('')">⬅️ Kembali ke Folder Utama</button>
-    <div id="konten"><p>Memuat semua file dan folder...</p></div>
-
-    <script>
-        const user = "hanifahrahma2025";
-        const repo = "TUGASUASAplikom_Hanifah_25030630005";
-        const host = ['a','p','i'].join('') + ".github." + "com";
-        const baseApi = "https://" + host + "/repos/" + user + "/" + repo + "/contents/";
-
-        async function muatData(path) {
-            const wadah = document.getElementById("konten");
-            const btnBack = document.getElementById("btn-back");
-            wadah.innerHTML = "<p>Memuat daftar file...</p>";
-            btnBack.style.display = path ? "inline-block" : "none";
-
-            try {
-                const res = await fetch(baseApi + path);
-                if (!res.ok) throw new Error("Gagal mengambil data");
-                const items = await res.json();
-
-                const folders = items.filter(i => i.type === "dir");
-                const pdfs = items.filter(i => i.type === "file" && i.name.toLowerCase().endsWith(".pdf"));
-                const docs = items.filter(i => i.type === "file" && /\.(en|md|tex|html)$/i.test(i.name) && i.name !== "index.html");
-                const images = items.filter(i => i.type === "file" && /\.(png|jpg|jpeg|gif|webp)$/i.test(i.name));
-                const others = items.filter(i => i.type === "file" && !pdfs.includes(i) && !docs.includes(i) && !images.includes(i) && i.name !== "index.html");
-
-                let html = "";
-
-                if (folders.length) {
-                    html += `<h2>📁 Folder</h2><ul>` + folders.map(f => 
-                        `<li>📁 <a href="#" onclick="muatData('${f.path}'); return false;">${f.name}</a></li>`
-                    ).join("") + `</ul>`;
-                }
-                if (pdfs.length) {
-                    html += `<h2>📄 Materi & Dokumen (PDF)</h2><ul>` + pdfs.map(f => 
-                        `<li>📄 <a href="${encodeURI(f.path)}" target="_blank">${f.name}</a></li>`
-                    ).join("") + `</ul>`;
-                }
-                if (docs.length) {
-                    html += `<h2>💻 File Sumber (EMT, Markdown, LaTeX)</h2><ul>` + docs.map(f => 
-                        `<li>📝 <a href="${encodeURI(f.path)}" target="_blank">${f.name}</a></li>`
-                    ).join("") + `</ul>`;
-                }
-                if (others.length) {
-                    html += `<h2>📎 File Lainnya</h2><ul>` + others.map(f => 
-                        `<li>📎 <a href="${encodeURI(f.path)}" target="_blank">${f.name}</a></li>`
-                    ).join("") + `</ul>`;
-                }
-                if (images.length) {
-                    html += `<h2>🖼️ Lampiran Gambar (${images.length} file)</h2><div class="grid-gambar">` + images.map(f => 
-                        `<a href="${encodeURI(f.path)}" target="_blank">🖼️ ${f.name}</a>`
-                    ).join("") + `</div>`;
-                }
-
-                wadah.innerHTML = html || "<p>Folder ini kosong.</p>";
-            } catch (e) {
-                wadah.innerHTML = "<p>Gagal memuat daftar file. Coba refresh halaman beberapa saat lagi.</p>";
-            }
-        }
-
-        muatData("");
-    </script>
+  <p>Mengalihkan ke <a href="https://github.com/hanifahrahma2025/TUGASUASAplikom_Hanifah_25030630005">repositori</a>...</p>
 </body>
 </html>
